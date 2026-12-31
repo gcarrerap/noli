@@ -1,0 +1,14 @@
+{
+  "id": "sonidos-animales",
+  "titulo": "Sonidos de Animales",
+  "descripcion": "Video con las instrucciones del juego, en inglés y español.",
+  "icono": "icono.svg",
+  "color": "#14586a",
+  "materia": "fiesta",
+  "edades": [4, 99],
+  "controles": ["tactil", "flechas", "remoto"],
+  "tv": true,
+  "ocultoEnTv": [],
+  "entrada": "index.html",
+  "version": "1"
+}
