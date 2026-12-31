@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#0d3b47;overflow:hidden;font-family:"Fredoka",system-ui,sans-serif}
+video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain}
+button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;
+  width:max-content;max-width:calc(100% - 32px);padding:.7em 1.2em;border:5px solid #fff3dc;border-radius:99px;background:#d1345b;color:#fff;
+  font:700 clamp(20px,3.4vw,56px)/1.1 "Fredoka",system-ui,sans-serif;cursor:pointer}
+button svg{flex:none;width:1.3em;height:1.3em;margin-right:.35em}
+button[hidden]{display:none}
